@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DEXTON - Diseño de Interiores y Exteriores</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f1ec; color:#2D2F30; }
+    header { background: #2D2F30; color: #fff; padding: 60px 20px; text-align: center; }
+    nav { background: #6f7b6f; padding: 15px; text-align: center; }
+    nav a { color: #fff; margin: 0 20px; text-decoration: none; font-weight: bold; font-size: 17px; }
+
+    .section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+
+    /* Secciones más limpias y elegantes */
+    .card { background: #ffffff; padding: 40px; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); border: 1px solid #e8e5df; }
+
+    /* Galería estilo WoodMarket */
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .gallery-grid img { width: 100%; border-radius: 10px; object-fit: cover; height: 220px; }
+
+    footer { background: #2D2F30; color: #fff; text-align: center; padding: 25px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header style="padding:0; margin:0;">
+    <div style="width:100%; height:420px; background-image:url('https://images.unsplash.com/photo-1505691723518-36a5ac3be353'); background-size:cover; background-position:center; display:flex; align-items:center; justify-content:center;">
+      <div style="background:rgba(0,0,0,0.45); padding:40px 60px; border-radius:10px;">
+        <h1 style="color:white; font-size:48px; margin:0; letter-spacing:2px;">DEXTON</h1>
+        <p style="color:white; font-size:20px; margin-top:10px;">Diseño de Interiores y Exteriores</p>
+      </div>
+    </div>
+  </header>
+
+  <a href="https://api.whatsapp.com/send?phone=5492216110894" style="position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:15px 20px; border-radius:50px; font-weight:bold; text-decoration:none; z-index:999;">WhatsApp</a>
+
+<nav>
+    <a href="#sobre">Sobre Nosotros</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#redes">Redes</a>
+  </nav>
+
+  <section id="sobre" class="section">
+    <div style="display:flex; gap:40px; align-items:center; flex-wrap:wrap;">
+
+      <div style="flex:1; min-width:280px;">
+        <h2 style="font-size:32px; margin-bottom:15px;">Sobre DEXTON</h2>
+        <p style="font-size:18px; line-height:1.6;">
+          Somos un estudio especializado en diseño de interiores y exteriores con un enfoque natural, moderno y cálido. 
+          Creamos espacios funcionales, elegantes y armónicos, cuidando cada detalle desde el concepto hasta la ejecución final.
+        </p>
+      </div>
+
+      <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae" style="width:420px; border-radius:12px; object-fit:cover;" />
+
+    </div>
+  </section>
+
+  <section id="servicios" class="section" style="background:#f0ede7;">
+    <h2 style="font-size:32px; text-align:center; margin-bottom:40px;">Servicios</h2>
+
+    <div style="max-width:900px; margin:auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:25px;">
+      <div style="padding:25px; background:white; border-radius:10px; border:1px solid #dfdcd4;">
+        <h3>Diseño de Interiores</h3>
+        <p>Transformamos espacios interiores con una planificación estética y funcional. Incluye selección de colores, iluminación, mobiliario, texturas y distribución estratégica para lograr ambientes armónicos y modernos.</p>
+      </div>
+
+      <div style="padding:25px; background:white; border-radius:10px; border:1px solid #dfdcd4;">
+        <h3>Diseño de Exteriores</h3>
+        <p>Diseñamos patios, terrazas y jardines creando áreas de disfrute con estilo natural. Incluye selección de materiales, mobiliario exterior, paleta verde, ambientación y optimización del espacio.</p>
+      </div>
+
+      <div style="padding:25px; background:white; border-radius:10px; border:1px solid #dfdcd4;">
+        <h3>Decoración y Ambientación</h3>
+        <p>Armamos ambientes completos mediante la elección de muebles, textiles, iluminación decorativa, arte, accesorios y coherencia visual. Ideal para renovar un espacio sin obras.</p>
+      </div>
+
+      <div style="padding:25px; background:white; border-radius:10px; border:1px solid #dfdcd4;">
+        <h3>Asesorías</h3>
+        <p>Brindamos asesoramiento profesional personalizado para optimizar tu espacio. Incluye recomendaciones de diseño, paletas de color, distribución y selección de mobiliario según tu estilo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section">
+    <div class="card">
+      <h2>Contacto</h2>
+      
+      <p>Completá el siguiente formulario para consultas o presupuestos:</p>
+      <form action="mailto:interioresyexterioresremodelacio@gmail.com" method="POST" enctype="text/plain">
+          <label for="name">Nombre</label>
+          <input type="text" id="name" name="Nombre" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="Email" required>
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="Mensaje" required></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+    </div>
+  </section>
+
+  <section id="redes" class="section">
+    <div class="card">
+      <h2>Redes Sociales</h2>
+      
+      <p>Seguinos para ver nuestros trabajos y novedades:</p>
+      <ul>
+        <li><strong>Instagram:</strong> <a href="https://www.instagram.com/dexton_arq" target="_blank">@dexton_arq</a></li>
+        <li><strong>Facebook:</strong> DEXTON Diseño</li>
+        <li><strong>WhatsApp:</strong> <a href="https://wa.me/5492216110894" target="_blank">Enviar WhatsApp</a></li>
+        <li><strong>Email:</strong> interioresyexterioresremodelacio@gmail.com</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 DEXTON - Diseño y Remodelación</p>
+    <section id="galeria" class="section">
+    <h2 style="font-size:32px; text-align:center; margin-bottom:40px;">Galería</h2>
+
+    <div class="gallery-grid">
+      <img src="/storage/emulated/0/Android/data/com.fazil.htmleditor/files/Documents/Dexton /media/images/COCINA009.jpg" />
+      <img src="/storage/emulated/0/Android/data/com.fazil.htmleditor/files/Documents/Dexton /media/images/r-architecture-rOk4VSMS3Ck-unsplash.jpg"/>
+      <img src="/storage/emulated/0/Android/data/com.fazil.htmleditor/files/Documents/Dexton /media/images/1a9d0e7caa32091ec4b1e951d03b5509.jpg" />
+      <img src="/storage/emulated/0/Android/data/com.fazil.htmleditor/files/Documents/Dexton /media/images/ab09bb45f7144032bef9a46ed18b45b9.jpg "/>
+    </div>
+  </section>
+
+<footer>
+</body>
+</html>
